@@ -9,8 +9,8 @@ Celem ierwszego spotkania z serii warsztatów jest zapoznanie uczestników z nar
 Jednym z potencjalnych zastosowań tych narzędzi jest automatyzacja trenowania i ewaluacji systemów uczenia maszynowego.
 
 W ramach warsztatów uczetnicy przygotują:
-1. "Job" w systemie ciągłej integracji Jenkins służący do obliczania metryk za pomocą skryptu z punktu 3. [[idz]](#1-jenkins)
-2. Skrypt budujący obraz Dockera, stanowiący środowisko do wywoływania skryptu z pkt. 3. [[idz]](#2-docker)
-3. Skrypt obliczający metryki mierzące jakość systemu ropoznawania mowy [[idz]](#3-metryki)
+1. "Job" w systemie ciągłej integracji Jenkins służący do obliczania metryk za pomocą skryptu z punktu 3. [[idz]](1.-Jenkins)
+2. Skrypt budujący obraz Dockera, stanowiący środowisko do wywoływania skryptu z pkt. 3. [[idz]](2.-Docker)
+3. Skrypt obliczający metryki mierzące jakość systemu ropoznawania mowy [[idz]](3.-Metryki)
 4. Skrypt generujący wykresy na podstawie skumulowanych metryk obliczonych w punkcie 4. [[idz]](#4-wykresy)
 
