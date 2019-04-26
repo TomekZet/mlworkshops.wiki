@@ -3,12 +3,31 @@
 ### Tomasz Ziętkiewicz
 #### Samsung R&D Poland
 
-Cel warsztatów
-==============
-Celem ierwszego spotkania z serii warsztatów jest zapoznanie uczestników z narzędziami ciągłej integracji (Continous Integration).
+Pierwszy z cyklu 3 warsztatów prowadzonych przez Doktorantów wdrożeniowych
+   1. Ciągła ewaluacja (Tomasz Ziętkiewicz, Samsung)
+   2. Rozpoznawanie mowy (Marcin Sikora, Samsung)
+   3. Modele językowe (Kamil Kaczmarek, Applica)
+
+Zasady zaliczenia
+=================
+- każdy z warsztatów zaliczany oddzielnie
+- warsztat 1.:
+   * zadanie 1. 4 pkt
+   * zadanie 2. 1 pkt
+   * zadanie 3. 2 pkt
+
+   7 pkt 5
+   6 pkt 4,5
+   5 pkt 4
+   4 pkt 3,5
+   3 pkt 3
+    
+Cel warsztatów 1.
+================
+Celem pierwszego spotkania z serii warsztatów jest zapoznanie uczestników z narzędziami ciągłej integracji (Continous Integration).
 Jednym z potencjalnych zastosowań tych narzędzi jest automatyzacja trenowania i ewaluacji systemów uczenia maszynowego.
 
-W ramach warsztatów uczetnicy przygotują:
+W ramach warsztatów uczestnicy przygotują:
 1. "Job" w systemie ciągłej integracji Jenkins służący do obliczania metryk za pomocą skryptu z punktu 3. [[idz]](1.-Jenkins)
 2. Skrypt budujący obraz Dockera, stanowiący środowisko do wywoływania skryptu z pkt. 3. [[idz]](2.-Docker)
 3. Skrypt obliczający metryki mierzące jakość systemu ropoznawania mowy [[idz]](3.-Metryki)
