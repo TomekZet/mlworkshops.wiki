@@ -16,6 +16,7 @@ Zasady zaliczenia
    * zadanie 2. 1 pkt
    * zadanie 3. 2 pkt
 
+
    |Punkty|Ocena|
    |------|-----|
    |7 pkt |  5  |
@@ -23,6 +24,8 @@ Zasady zaliczenia
    |5 pkt |  4  |
    |4 pkt | 3,5 |
    |3 pkt |  3  |
+
+ - Ocena z przedmiotu: średnia arytmetyczna z ocen z 3 warsztatów
     
 Cel warsztatów 1.
 ================
@@ -30,7 +33,7 @@ Celem pierwszego spotkania z serii warsztatów jest zapoznanie uczestników z na
 Jednym z potencjalnych zastosowań tych narzędzi jest automatyzacja trenowania i ewaluacji systemów uczenia maszynowego.
 
 W ramach warsztatów uczestnicy przygotują:
-1. "Job" w systemie ciągłej integracji Jenkins służący do obliczania metryk za pomocą skryptu z punktu 3. [[idz]](1.-Jenkins)
+1.  Projekt w systemie ciągłej integracji Jenkins służący do obliczania metryk za pomocą skryptu z punktu 3. [[idz]](1.-Jenkins)
 2. Skrypt budujący obraz Dockera, stanowiący środowisko do wywoływania skryptu z pkt. 3. [[idz]](2.-Docker)
 3. Skrypt obliczający metryki mierzące jakość systemu ropoznawania mowy [[idz]](3.-Metryki)
 4. Skrypt generujący wykresy na podstawie skumulowanych metryk obliczonych w punkcie 4. [[idz]](#4-wykresy)
