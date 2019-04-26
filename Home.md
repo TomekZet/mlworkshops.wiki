@@ -13,9 +13,9 @@ Zasady zaliczenia
 =================
 - każdy z warsztatów zaliczany oddzielnie
 - warsztat 1.:
-   * zadanie 1. 4 pkt
+   * zadanie 1. 3 pkt
    * zadanie 2. 1 pkt
-   * zadanie 3. 2 pkt
+   * zadanie 3. 3 pkt
    * zadanie 4. 2 pkt
 
 
