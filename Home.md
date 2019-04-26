@@ -29,6 +29,8 @@ Zasady zaliczenia
    |5 pkt |  4  |
    |4 pkt | 3,5 |
    |3 pkt |  3  |
+
+ - [Tabelka z punktami i ocenami](https://docs.google.com/spreadsheets/d/1gTXvd5CyhNNSWVGU4P7cWB6u7wiu9QRnQyQb0YGWLMA/edit?usp=sharing)
  
  - Jeśli nie zdążą Państwo oddać zadań na zajęciach, proszę po ukończeniu wysłać do mnie maila z linkami do stworzonych projektów na Jenkinsie
 
