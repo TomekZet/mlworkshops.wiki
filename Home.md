@@ -1,8 +1,11 @@
 # https://github.com/TomekZet/mlworkshops/wiki
 # Warsztaty z uczenia maszynowego
 ### WMI UAM 2019
-### Tomasz Ziętkiewicz
+### Tomasz Ziętkiewicz 
 #### Samsung R&D Poland
+#### Kontakt:
+ * tomasz . zietkiewicz @ amu.edu.pl
+ * Konsultacje: wtorek 12:00 - 13:00 (proszę o umówienie się mailowo)
 
 Pierwszy z cyklu 3 warsztatów prowadzonych przez Doktorantów wdrożeniowych
    1. Ciągła ewaluacja (Tomasz Ziętkiewicz, Samsung)
