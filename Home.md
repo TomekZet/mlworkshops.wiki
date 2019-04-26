@@ -30,7 +30,11 @@ Zasady zaliczenia
    |4 pkt | 3,5 |
    |3 pkt |  3  |
 
+ - Deadlin: do następnych zajęć
+
  - Ocena z przedmiotu: średnia arytmetyczna z ocen z 3 warsztatów
+
+
     
 Cel warsztatów 1.
 ================
