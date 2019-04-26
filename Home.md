@@ -16,6 +16,7 @@ Zasady zaliczenia
    * zadanie 1. 4 pkt
    * zadanie 2. 1 pkt
    * zadanie 3. 2 pkt
+   * zadanie 4. 2 pkt
 
 
    |Punkty|Ocena|
