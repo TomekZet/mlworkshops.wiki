@@ -19,13 +19,9 @@ Zasady zaliczenia
    |Punkty|Ocena|
    |------|-----|
    |7 pkt |  5  |
-   |------|-----|
    |6 pkt | 4,5 |
-   |------|-----|
    |5 pkt |  4  |
-   |------|-----|
    |4 pkt | 3,5 |
-   |------|-----|
    |3 pkt |  3  |
     
 Cel warsztatów 1.
