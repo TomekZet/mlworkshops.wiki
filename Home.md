@@ -29,8 +29,10 @@ Zasady zaliczenia
    |5 pkt |  4  |
    |4 pkt | 3,5 |
    |3 pkt |  3  |
+ 
+ - Jeśli nie zdążą Państwo oddać zadań na zajęciach, proszę po ukończeniu wysłać do mnie maila z linkami do stworzonych projektów na Jenkinsie
 
- - Deadlin: do następnych zajęć
+ - Deadline: do następnych zajęć (17.05)
 
  - Ocena z przedmiotu: średnia arytmetyczna z ocen z 3 warsztatów
 
