@@ -1,3 +1,4 @@
+# https://github.com/TomekZet/mlworkshops/wiki
 # Warsztaty z uczenia maszynowego
 ### WMI UAM 2019
 ### Tomasz Ziętkiewicz
