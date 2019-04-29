@@ -10,7 +10,7 @@
 Pierwszy z cyklu 3 warsztatów prowadzonych przez Doktorantów wdrożeniowych
    1. Ciągła ewaluacja (Tomasz Ziętkiewicz, Samsung)
    2. Rozpoznawanie mowy (Marcin Sikora, Samsung)
-   3. Modele językowe (Kamil Kaczmarek, Applica)
+   3. Modele językowe (Karol Kaczmarek, Applica)
 
 Zasady zaliczenia
 =================
