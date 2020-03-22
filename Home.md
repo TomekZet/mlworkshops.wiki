@@ -1,20 +1,27 @@
 # https://github.com/TomekZet/mlworkshops/wiki
-# Warsztaty z uczenia maszynowego
-### WMI UAM 2019
+# Warsztaty z uczenia maszynowego C, cześć 1
+## Kod przedmiotu: 06-DWUMUI0
+### WMI UAM 2020
 ### Tomasz Ziętkiewicz 
 #### Samsung R&D Poland
 #### Kontakt:
- * tomasz . zietkiewicz @ amu.edu.pl
- * Konsultacje: wtorek 12:00 - 13:00 (proszę o umówienie się mailowo)
+ * tomasz.zietkiewicz @ amu.edu.pl
+ * Konsultacje: MS Teams (proszę o umówienie się mailowo)
 
-Pierwszy z cyklu 3 warsztatów prowadzonych przez Doktorantów wdrożeniowych
-   1. Ciągła ewaluacja (Tomasz Ziętkiewicz, Samsung)
-   2. Rozpoznawanie mowy (Marcin Sikora, Samsung)
-   3. Modele językowe (Karol Kaczmarek, Applica)
+#### Terminy:
+   1. (27-03-2020) Część 1. Ciągła ewaluacja, konteneryzacja (Tomasz Ziętkiewicz)
+   2. (03-04-2020) Część 2. Cloud computing (Jakub Pokrywka)
+   3. (24-04-2020) Zajęcia podsumowujące, prezentacja przygotowanych projektów
+
+#### Forma:
+Ze względu na wprowadzenie na UAM i WMI kształcenia zdalnego warsztaty będą prowadzone w formie zdalnej, przy pomocy progamu MS Teams.
+
 
 Zasady zaliczenia
 =================
-- każdy z warsztatów zaliczany oddzielnie
+- Część 1. i 2. zaliczane oddzielnie
+- Należy uzyskać zaliczenie z obu części, żeby otrzymać zaliczenie przedmiotu
+- Ocena za przedmiot: średnia arytmetyczna ocen z obu części
 - warsztat 1.:
    * zadanie 1. 3 pkt
    * zadanie 2. 1 pkt
@@ -24,19 +31,15 @@ Zasady zaliczenia
 
    |Punkty|Ocena|
    |------|-----|
-   |7 pkt |  5  |
-   |6 pkt | 4,5 |
-   |5 pkt |  4  |
-   |4 pkt | 3,5 |
-   |3 pkt |  3  |
+   |9 pkt |  5  |
+   |8 pkt | 4,5 |
+   |7 pkt |  4  |
+   |6 pkt | 3,5 |
+   |5 pkt |  3  |
 
- - [Tabelka z punktami i ocenami](https://docs.google.com/spreadsheets/d/1gTXvd5CyhNNSWVGU4P7cWB6u7wiu9QRnQyQb0YGWLMA/edit?usp=sharing)
+ - [Tabelka z punktami i ocenami](https://docs.google.com/spreadsheets/d/1ZL8rTIZE_zlsO6l_PyxaTZYjGu0MR5kjMvaCZ6UkpbM/edit?usp=sharing)
  
- - Jeśli nie zdążą Państwo oddać zadań na zajęciach, proszę po ukończeniu wysłać do mnie maila z linkami do stworzonych projektów na Jenkinsie
-
- - Deadline: do następnych zajęć (17.05)
-
- - Ocena z przedmiotu: średnia arytmetyczna z ocen z 3 warsztatów
+ - Deadline: do zajęć podsumowujących (24-04-2020)
 
 
     
@@ -46,7 +49,7 @@ Celem pierwszego spotkania z serii warsztatów jest zapoznanie uczestników z na
 Jednym z potencjalnych zastosowań tych narzędzi jest automatyzacja trenowania i ewaluacji systemów uczenia maszynowego.
 
 W ramach warsztatów uczestnicy przygotują:
-1.  Projekt w systemie ciągłej integracji Jenkins służący do obliczania metryk za pomocą skryptu z punktu 3. [[idz]](1.-Jenkins)
+1. Projekt w systemie ciągłej integracji Jenkins służący do obliczania metryk za pomocą skryptu z punktu 3. [[idz]](1.-Jenkins)
 2. Skrypt budujący obraz Dockera, stanowiący środowisko do wywoływania skryptu z pkt. 3. [[idz]](2.-Docker)
 3. Skrypt obliczający metryki mierzące jakość systemu ropoznawania mowy [[idz]](3.-Metryki)
 4. Skrypt generujący wykresy na podstawie skumulowanych metryk obliczonych w punkcie 4. [[idz]](4.-Wykresy)
