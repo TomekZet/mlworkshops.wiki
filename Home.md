@@ -1,6 +1,6 @@
 # https://github.com/TomekZet/mlworkshops/wiki
 # Warsztaty z uczenia maszynowego C, cześć 1
-## Kod przedmiotu: 06-DWUCUI0
+#### Kod przedmiotu: 06-DWUCUI0
 ### WMI UAM 2020
 ### Tomasz Ziętkiewicz 
 #### Samsung R&D Poland
