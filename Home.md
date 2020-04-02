@@ -38,19 +38,19 @@ Zasady zaliczenia
    |5 pkt |  3  |
 
  - [Tabelka z punktami i ocenami](https://docs.google.com/spreadsheets/d/1ZL8rTIZE_zlsO6l_PyxaTZYjGu0MR5kjMvaCZ6UkpbM/edit?usp=sharing)
- 
- - Deadline: do zajęć podsumowujących (24-04-2020)
+
+ - Deadline: do zajęć podsumowujących
 
 
     
 Cel warsztatów 1.
 ================
-Celem pierwszego spotkania z serii warsztatów jest zapoznanie uczestników z narzędziami ciągłej integracji (Continous Integration).
+Celem pierwszego spotkania z serii warsztatów jest zapoznanie uczestników z narzędziami ciągłej integracji (Continous Integration, CI).
 Jednym z potencjalnych zastosowań tych narzędzi jest automatyzacja trenowania i ewaluacji systemów uczenia maszynowego.
 
 W ramach warsztatów uczestnicy przygotują:
 1. Projekt w systemie ciągłej integracji Jenkins służący do obliczania metryk za pomocą skryptu z punktu 3. [[idz]](1.-Jenkins)
 2. Skrypt budujący obraz Dockera, stanowiący środowisko do wywoływania skryptu z pkt. 3. [[idz]](2.-Docker)
-3. Skrypt obliczający metryki mierzące jakość systemu ropoznawania mowy [[idz]](3.-Metryki)
-4. Skrypt generujący wykresy na podstawie skumulowanych metryk obliczonych w punkcie 4. [[idz]](4.-Wykresy)
+3. Skrypt obliczający metryki mierzące jakość systemu rozpoznawania mowy [[idz]](3.-Metryki)
+4. Projekt Jenkins generujący wykresy na podstawie skumulowanych metryk obliczonych w punkcie 3. [[idz]](4.-Wykresy)
 
