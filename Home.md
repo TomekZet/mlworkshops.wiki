@@ -9,9 +9,9 @@
  * Konsultacje: MS Teams (proszę o umówienie się mailowo)
 
 #### Terminy:
-   1. (27-03-2020) Część 1. Ciągła ewaluacja, konteneryzacja (Tomasz Ziętkiewicz)
-   2. (03-04-2020) Część 2. Cloud computing (Jakub Pokrywka)
-   3. (24-04-2020) Zajęcia podsumowujące, prezentacja przygotowanych projektów
+   1. (03-04-2020) Część 1. Ciągła ewaluacja, konteneryzacja (Tomasz Ziętkiewicz)
+   2. (24-04-2020) Część 2. Cloud computing (Jakub Pokrywka)
+   3. (indywidualnie) Zajęcia podsumowujące, prezentacja przygotowanych projektów
 
 #### Forma:
 Ze względu na wprowadzenie na UAM i WMI kształcenia zdalnego warsztaty będą prowadzone w formie zdalnej, przy pomocy progamu MS Teams.
