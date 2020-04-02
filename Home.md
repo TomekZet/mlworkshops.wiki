@@ -14,7 +14,7 @@
    3. (indywidualnie) Zajęcia podsumowujące, prezentacja przygotowanych projektów
 
 #### Forma:
-Ze względu na wprowadzenie na UAM i WMI kształcenia zdalnego warsztaty będą prowadzone w formie zdalnej, przy pomocy progamu MS Teams.
+Ze względu na wprowadzenie na UAM i WMI kształcenia zdalnego warsztaty będą prowadzone w formie zdalnej, przy pomocy progamu MS Teams: [link do grupy](https://teams.microsoft.com/l/channel/19%3a35da189f7ded434d9761d92a5af9c1f0%40thread.skype/General?groupId=d1084c22-489d-4cbe-adef-dedda97fbbfa&tenantId=73689ee1-b42f-4e25-a5f6-66d1f29bc092)
 
 
 Zasady zaliczenia
