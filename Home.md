@@ -24,8 +24,9 @@ Zasady zaliczenia
 - warsztat 1.:
    * zadanie 1. 3 pkt
    * zadanie 2. 1 pkt
-   * zadanie 3. 3 pkt
+   * zadanie 3. 2 pkt
    * zadanie 4. 3 pkt
+   * zadanie 5. 1 pkt 
 
    |Punkty|Ocena|
    |------|-----|
@@ -53,4 +54,5 @@ W ramach warsztatów uczestnicy przygotują:
 2. Skrypt budujący obraz Dockera, stanowiący środowisko do wywoływania skryptu z pkt. 3. [[idz]](2.-Docker)
 3. Skrypt obliczający metryki mierzące jakość systemu rozpoznawania mowy [[idz]](3.-Metryki)
 4. Projekt Jenkins generujący wykresy na podstawie skumulowanych metryk obliczonych w punkcie 3. [[idz]](4.-Wykresy)
+5. Projekt Jenkins wysyłający email o sparametryzowanej treści [[idz]](5.-Parametry-i-powiadomienia)
 
