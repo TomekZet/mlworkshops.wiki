@@ -19,15 +19,13 @@ Ze względu na wprowadzenie na UAM i WMI kształcenia zdalnego warsztaty będą 
 
 Zasady zaliczenia
 =================
-- Część 1. i 2. zaliczane oddzielnie
+- Części 1. i 2. zaliczane oddzielnie
 - Należy uzyskać zaliczenie z obu części, żeby otrzymać zaliczenie przedmiotu
-- Ocena za przedmiot: średnia arytmetyczna ocen z obu części
 - warsztat 1.:
    * zadanie 1. 3 pkt
    * zadanie 2. 1 pkt
    * zadanie 3. 3 pkt
-   * zadanie 4. 2 pkt
-
+   * zadanie 4. 3 pkt
 
    |Punkty|Ocena|
    |------|-----|
@@ -36,6 +34,8 @@ Zasady zaliczenia
    |7 pkt |  4  |
    |6 pkt | 3,5 |
    |5 pkt |  3  |
+
+- Ocena za przedmiot: średnia arytmetyczna ocen z obu części (przy czym obie części muszą być zaliczone na co najmniej 3)
 
  - [Tabelka z punktami i ocenami](https://docs.google.com/spreadsheets/d/1ZL8rTIZE_zlsO6l_PyxaTZYjGu0MR5kjMvaCZ6UkpbM/edit?usp=sharing)
 
